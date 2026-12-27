@@ -1443,6 +1443,8 @@ dd {
 }
 
 .site-footer {
+  position: relative;
+  z-index: 1;
   background: var(--burgundy-deep);
   color: var(--ivory);
   border-top: 2px solid var(--gold);
